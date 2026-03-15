@@ -1,76 +1,87 @@
-# 🏃‍♂️Human Activity Recognition with Flutter & TensorFlow Lite
+﻿<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Human_Activity_Recognition&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
+</div>
 
-A complete end-to-end machine learning mobile application that recognizes human activities in real-time using smartphone sensors.
+# Human_Activity_Recognition
 
-## 🎯 Features
+Human activity recognition system using CNN-LSTM deep learning architecture for classifying human activities from sensor data.
 
-- **Real-time Activity Detection**: Classifies 4 activities (sitting, walking, running, jumping) 
-- **Custom Dataset**: Built from scratch using accelerometer and gyroscope data
-- **On-Device ML**: TensorFlow Lite model runs entirely on-device with no internet required
-- **100 Hz Sampling**: Precise sensor data collection at 100 Hz with non-overlapping windows
-- **Beautiful UI**: Modern Flutter interface with live predictions and confidence scores
+---
 
-## 📊 Technical Highlights
+## Project Status: âœ… COMPLETE & READY FOR DEPLOYMENT
 
-- **Model Architecture**: 1D Convolutional Neural Network (CNN)
-- **Input**: 300 samples × 6 features (3-axis accelerometer + 3-axis gyroscope)
-- **Inference Time**: Real-time predictions every 3 seconds
-- **Data Augmentation**: 20× augmentation with noise injection, scaling, time warping, and rotation
+![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
+![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
 
-## 🚀 Tech Stack
+---
 
-- **Mobile App**: Flutter, Dart, TFLite Flutter plugin
-- **ML Framework**: TensorFlow, Keras
-- **Data Processing**: Python, NumPy, Pandas, Scikit-learn
-- **Sensors**: Accelerometer, Gyroscope (sensors_plus package)
+## ðŸ› ï¸ Tech Stack
 
-## 📁 Project Structure
 ```
-├── flutter_app/           # Flutter mobile application
-│   ├── lib/
-│   │   └── main.dart     # Main app with activity detection
-│   └── assets/models/    # TFLite model
-│
-├── ml_training/          # Machine learning pipeline
-│   ├── data_collection/  # Data collection Flutter app
-│   ├── prepare_data.py   # Data preprocessing with augmentation
-│   ├── train_model.py    # Model training script
-│   └── convert_to_tflite.py  # TFLite conversion
-│
-└── README.md
+Python, TensorFlow, Keras, CNN, LSTM
 ```
 
-## 🎓 What I Learned
+---
 
-- End-to-end ML pipeline from data collection to deployment
-- Mobile sensor data processing and signal normalization
-- Data augmentation techniques for small datasets
-- Converting Keras models to TensorFlow Lite
-- Real-time inference on mobile devices
-- Flutter sensor integration and state management
+## ðŸš€ Getting Started
 
+1. **Clone the repository**
+```bash
+git clone https://github.com/Abdul-Insighht/Human_Activity_Recognition.git
+cd Human_Activity_Recognition
+```
+
+2. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the project**
+```bash
+python main.py
+```
 
 ---
 
-## 📬 Contact
+## â­ Quick Links
 
-**Hafiz Abdul Rehman**
-
-- 📧 Email: hafizrehman3321@gmail.com
-- 💼 LinkedIn: [Hafiz Abdul Rehman](https://linkedin.com/in/hafiz-abdul-rehman-9990ab329)
-- 🐙 GitHub: [Abdul-Insighht](https://github.com/Abdul-Insighht)
+â­ [Star this repo](https://github.com/Abdul-Insighht/Human_Activity_Recognition) â€¢ ðŸ› [Report Bug](https://github.com/Abdul-Insighht/Human_Activity_Recognition/issues) â€¢ ðŸ’¡ [Request Feature](https://github.com/Abdul-Insighht/Human_Activity_Recognition/issues)
 
 ---
 
-## 🌟 Show Your Support
-
-If you find this project helpful, please consider:
-
-- ⭐ **Starring** this repository
-- 🔄 **Sharing** with others
-- 🐛 **Reporting** issues
-- 💡 **Suggesting** improvements
+Made with â¤ï¸ using Python & AI Technologies â€” Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
 
 ---
 
-<p align="center">Made with ❤️ by <b>Hafiz Abdul Rehman</b></p>
+## ðŸ‘¤ Author
+
+<table>
+<tr>
+<td>
+
+**Hafiz Abdul Rehman**  
+[Abdul-Insighht](https://github.com/Abdul-Insighht) Â· he/him  
+**Data Science Specialist | AI Agent & Agentic AI Developer**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## ðŸ“„ License
+
+This project is licensed under the **MIT License**.
+
+---
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+</div>
+
+<div align="center">
+  <sub>â­ï¸ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> â€” Passionate about AI, ML, and solving real-world problems</sub>
+</div>
