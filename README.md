@@ -1,5 +1,11 @@
 # Human Activity Recognition — On-Device 1D CNN & Flutter Mobile App
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![TensorFlow Lite](https://img.shields.io/badge/Edge-TFLite%20(1.25%20MB)-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/lite)
+[![Flutter](https://img.shields.io/badge/Mobile-Flutter%20App-02569B?logo=flutter&logoColor=white)](./APP)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 End-to-end **Human Activity Recognition (HAR)** system that transforms 6-axis smartphone IMU sensor streams into real-time activity predictions (**Sitting, Jumping, Walking, Running**) using a **1D Convolutional Neural Network**, **TensorFlow Lite dynamic quantization**, and a **Flutter** mobile application.
 
 ## Overview
